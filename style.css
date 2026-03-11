@@ -1,0 +1,30 @@
+body{
+    background-color:#111;
+    color:white;
+    font-family:Arial;
+    margin:0;
+    }
+    
+    header{
+    background:#000;
+    text-align:center;
+    padding:30px;
+    }
+    
+    section{
+    background:#1e1e1e;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    }
+    
+    h2{
+    color:#00ffcc;
+    }
+    
+    footer{
+    text-align:center;
+    padding:20px;
+    color:gray;
+    }
+    
